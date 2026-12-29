@@ -1,0 +1,279 @@
+.page {
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--green-primary);
+}
+
+.printButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 38px;
+  padding: 0.375rem 0.875rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--surface-white);
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.printButton:hover {
+  background-color: var(--green-light);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  margin-bottom: 1.5rem;
+}
+
+.badgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.candidateName {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.title {
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.valueText {
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.retractedValue {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.emptyValue {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.noticeWrap {
+  margin-bottom: 1.25rem;
+}
+
+.card {
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--surface-white);
+  margin-bottom: 1.25rem;
+}
+
+.cardTitle {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.875rem;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.875rem;
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.detailItem:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.detailLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.detailValue {
+  font-size: 0.9375rem;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.shareRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.sourceList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.sourceItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.sourceMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sourceTitle {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.sourceInfo {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.sourceActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.downloadNote {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.citeBox {
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--ink);
+  margin-bottom: 0.875rem;
+  word-break: break-word;
+}
+
+.reportRow {
+  margin-top: 1.5rem;
+}
+
+.reportLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--red);
+  padding: 0.625rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--red);
+  background-color: var(--red-light);
+}
+
+.reportLink:hover {
+  background-color: var(--surface-white);
+  text-decoration: none;
+}
+
+.pairedLink {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: var(--green-primary);
+}
+
+.loading {
+  padding: 2rem;
+  text-align: center;
+  color: var(--muted);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+@media (min-width: 640px) {
+  .detailsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detailItem {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .sourceItem {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding-top: 2rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+}
+
+@media print {
+  .card,
+  .sourceItem,
+  .citeBox {
+    border-color: var(--muted);
+    break-inside: avoid;
+  }
+
+  .page {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ElectTruth NG",
+  "description": "Verified facts. Sourced records. A neutral civic information website giving Nigerians a sourced, citable record of the 2027 presidential candidates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

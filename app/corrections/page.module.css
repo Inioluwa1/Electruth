@@ -1,0 +1,163 @@
+.page {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--muted);
+  max-width: 60ch;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--surface-white);
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--surface-white);
+  color: var(--ink);
+  font-size: 0.9375rem;
+}
+
+.input,
+.select {
+  min-height: 46px;
+}
+
+.textarea {
+  min-height: 132px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--placeholder);
+}
+
+.inputError {
+  border-color: var(--red);
+}
+
+.evidenceBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.evidenceHeading {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.errorText {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--red);
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  margin-top: 0.125rem;
+  accent-color: var(--green-primary);
+  flex-shrink: 0;
+}
+
+.checkboxLabel {
+  font-size: 0.9rem;
+  color: var(--ink);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sideCard {
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--green-lighter);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sideTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.sideList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  padding-left: 1.125rem;
+  list-style: disc;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding-top: 2.5rem;
+  }
+
+  .title {
+    font-size: 2.25rem;
+  }
+
+  .layout {
+    grid-template-columns: 1.65fr 1fr;
+    gap: 2rem;
+  }
+}

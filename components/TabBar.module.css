@@ -1,0 +1,35 @@
+.tabWrap {
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border);
+  -webkit-overflow-scrolling: touch;
+}
+
+.tabList {
+  display: flex;
+  gap: 0.25rem;
+  min-width: max-content;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.625rem 0.875rem;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background-color: transparent;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: var(--green-primary);
+}
+
+.tabActive {
+  color: var(--green-primary);
+  font-weight: 700;
+  border-bottom-color: var(--green-primary);
+}

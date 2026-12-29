@@ -1,0 +1,588 @@
+{
+  "_comment": "SAMPLE DATA ONLY. All candidates, facts, dates, and source URLs below are fictional placeholders for preview purposes and do not represent real findings about any real person or party.",
+  "candidates": [
+    {
+      "id": "cand-01",
+      "slug": "adekunle-balogun",
+      "fullName": "Adekunle Balogun",
+      "aliases": ["Kunle Balogun", "A. Balogun"],
+      "party": "Civic Progress Alliance",
+      "partyCode": "CPA",
+      "runningMate": "Hauwa Garba",
+      "ballotStatus": "cleared",
+      "lastReviewed": "2026-12-20",
+      "ballotOrder": 1,
+      "sources": [
+        {
+          "id": "src-ab-1",
+          "title": "INEC Form EC9 Candidate Personal Particulars (Sample)",
+          "publisher": "INEC Nigeria",
+          "url": "https://inecnigeria.org",
+          "capturedAt": "2026-11-12",
+          "fileLabel": "form-ec9-balogun-sample.pdf",
+          "fileSize": "1.4 MB"
+        },
+        {
+          "id": "src-ab-2",
+          "title": "Official Campaign Manifesto 2027 (Sample)",
+          "publisher": "CPA Campaign Office",
+          "url": "https://example.org/cpa-manifesto-2027",
+          "capturedAt": "2026-11-28",
+          "fileLabel": "cpa-manifesto-sample.pdf",
+          "fileSize": "2.8 MB"
+        },
+        {
+          "id": "src-ab-3",
+          "title": "Code of Conduct Bureau Summary Filing Notice (Sample)",
+          "publisher": "Public Filing Archive",
+          "url": "https://example.org/ccb-notice-01",
+          "capturedAt": "2026-12-05",
+          "fileLabel": "asset-filing-summary-sample.pdf",
+          "fileSize": "420 KB"
+        },
+        {
+          "id": "src-ab-4",
+          "title": "Federal High Court Cause List Extract (Sample)",
+          "publisher": "Judiciary Public Registry",
+          "url": "https://example.org/court-extract-01",
+          "capturedAt": "2026-12-10",
+          "fileLabel": "court-registry-extract-sample.pdf",
+          "fileSize": "680 KB"
+        }
+      ],
+      "facts": [
+        {
+          "id": "ab-birth-year",
+          "kind": "identity",
+          "label": "Date of birth",
+          "value": "14 March 1966",
+          "originState": "official-record",
+          "validFrom": "2026-11-12",
+          "publishedAt": "2026-11-15",
+          "sourceIds": ["src-ab-1"]
+        },
+        {
+          "id": "ab-state-origin",
+          "kind": "identity",
+          "label": "State of origin",
+          "value": "Oyo State",
+          "originState": "official-record",
+          "publishedAt": "2026-11-15",
+          "sourceIds": ["src-ab-1"]
+        },
+        {
+          "id": "ab-bsc-degree",
+          "kind": "education",
+          "label": "Undergraduate degree",
+          "value": "B.Sc. Economics, University of Ibadan (1988)",
+          "originState": "self-declared",
+          "validFrom": "1988-07-01",
+          "publishedAt": "2026-11-15",
+          "sourceIds": ["src-ab-1"]
+        },
+        {
+          "id": "ab-governor-role",
+          "kind": "position",
+          "label": "State Commissioner for Finance",
+          "value": "Served in Oyo State Executive Council (sample entry)",
+          "originState": "official-record",
+          "validFrom": "2011-06-01",
+          "validTo": "2019-05-29",
+          "publishedAt": "2026-11-16",
+          "sourceIds": ["src-ab-1"]
+        },
+        {
+          "id": "ab-party-cpa",
+          "kind": "party-membership",
+          "label": "Current party membership",
+          "value": "Civic Progress Alliance (CPA), joined 2018",
+          "originState": "self-declared",
+          "validFrom": "2018-03-10",
+          "publishedAt": "2026-11-16",
+          "sourceIds": ["src-ab-1"]
+        },
+        {
+          "id": "ab-declaration",
+          "kind": "declaration",
+          "label": "Public asset declaration",
+          "value": "Acknowledgement slip filed in sample registry notice; full schedule not published online.",
+          "originState": "official-record",
+          "publishedAt": "2026-12-06",
+          "sourceIds": ["src-ab-3"]
+        },
+        {
+          "id": "ab-court-record",
+          "kind": "court-record",
+          "label": "Pre-election nomination filings",
+          "value": "No active disqualification order recorded in the sample registry extract.",
+          "originState": "official-record",
+          "publishedAt": "2026-12-12",
+          "sourceIds": ["src-ab-4"]
+        },
+        {
+          "id": "ab-pledge-power",
+          "kind": "campaign-claim",
+          "label": "Power generation target pledge",
+          "value": "Pledges to expand grid distribution capacity by 6,000 MW within four years.",
+          "originState": "campaign-claim",
+          "validFrom": "2026-11-28",
+          "publishedAt": "2026-11-30",
+          "sourceIds": ["src-ab-2"]
+        }
+      ]
+    },
+    {
+      "id": "cand-02",
+      "slug": "amina-yusuf",
+      "fullName": "Amina Yusuf",
+      "aliases": ["Dr. Amina Yusuf", "A. Yusuf"],
+      "party": "National Renewal Front",
+      "partyCode": "NRF",
+      "runningMate": "Chinedu Okafor",
+      "ballotStatus": "cleared",
+      "lastReviewed": "2026-12-22",
+      "ballotOrder": 2,
+      "sources": [
+        {
+          "id": "src-ay-1",
+          "title": "INEC Form EC9 Candidate Personal Particulars (Sample)",
+          "publisher": "INEC Nigeria",
+          "url": "https://inecnigeria.org",
+          "capturedAt": "2026-11-10",
+          "fileLabel": "form-ec9-yusuf-sample.pdf",
+          "fileSize": "1.6 MB"
+        },
+        {
+          "id": "src-ay-2",
+          "title": "NRF Presidential Biography Booklet (Sample)",
+          "publisher": "NRF Campaign Secretariat",
+          "url": "https://example.org/nrf-bio-2027",
+          "capturedAt": "2026-11-20",
+          "fileLabel": "nrf-bio-sample.pdf",
+          "fileSize": "1.1 MB"
+        },
+        {
+          "id": "src-ay-3",
+          "title": "Campaign Clarification Statement (Sample)",
+          "publisher": "NRF Spokesperson Desk",
+          "url": "https://example.org/nrf-clarification",
+          "capturedAt": "2026-12-08",
+          "fileLabel": "nrf-statement-sample.pdf",
+          "fileSize": "260 KB"
+        }
+      ],
+      "facts": [
+        {
+          "id": "ay-birth-year",
+          "kind": "identity",
+          "label": "Date of birth",
+          "value": "02 August 1971",
+          "originState": "official-record",
+          "publishedAt": "2026-11-14",
+          "sourceIds": ["src-ay-1"]
+        },
+        {
+          "id": "ay-state-origin",
+          "kind": "identity",
+          "label": "State of origin",
+          "value": "Kaduna State",
+          "originState": "official-record",
+          "publishedAt": "2026-11-14",
+          "sourceIds": ["src-ay-1"]
+        },
+        {
+          "id": "ay-education-form",
+          "kind": "education",
+          "label": "Postgraduate graduation year (Form EC9)",
+          "value": "M.Sc. Public Policy, Ahmadu Bello University, listed as 2001",
+          "originState": "disputed",
+          "validFrom": "2001-01-01",
+          "publishedAt": "2026-11-22",
+          "sourceIds": ["src-ay-1"],
+          "discrepancyNote": "Form EC9 lists 2001 as the graduation year, while the 2026 campaign biography booklet lists 2003. Both sources are displayed so readers can review the difference.",
+          "replyText": "The campaign office stated in a sample clarification note that coursework concluded in 2001 and the formal convocation certificate was issued in 2003.",
+          "pairedFactId": "ay-education-bio"
+        },
+        {
+          "id": "ay-education-bio",
+          "kind": "education",
+          "label": "Postgraduate graduation year (Campaign bio)",
+          "value": "M.Sc. Public Policy, Ahmadu Bello University, listed as 2003",
+          "originState": "disputed",
+          "validFrom": "2003-01-01",
+          "publishedAt": "2026-11-22",
+          "sourceIds": ["src-ay-2", "src-ay-3"],
+          "discrepancyNote": "The campaign biography booklet states 2003, which differs from the 2001 date recorded on the sample Form EC9 filing.",
+          "replyText": "The campaign office stated in a sample clarification note that coursework concluded in 2001 and the formal convocation certificate was issued in 2003.",
+          "pairedFactId": "ay-education-form"
+        },
+        {
+          "id": "ay-position-min",
+          "kind": "position",
+          "label": "Former Special Adviser on Health Systems",
+          "value": "Advised on primary healthcare budgeting (sample record)",
+          "originState": "self-declared",
+          "validFrom": "2015-08-01",
+          "validTo": "2021-04-30",
+          "publishedAt": "2026-11-18",
+          "sourceIds": ["src-ay-1"]
+        },
+        {
+          "id": "ay-party-nrf",
+          "kind": "party-membership",
+          "label": "Current party membership",
+          "value": "National Renewal Front (NRF), founding member",
+          "originState": "self-declared",
+          "validFrom": "2020-02-14",
+          "publishedAt": "2026-11-18",
+          "sourceIds": ["src-ay-2"]
+        },
+        {
+          "id": "ay-declaration",
+          "kind": "declaration",
+          "label": "Public asset declaration",
+          "value": "Summary filed voluntarily in sample portal booklet.",
+          "originState": "self-declared",
+          "publishedAt": "2026-12-01",
+          "sourceIds": ["src-ay-2"]
+        },
+        {
+          "id": "ay-pledge-clinics",
+          "kind": "campaign-claim",
+          "label": "Primary healthcare pledge",
+          "value": "Commits to upgrading 1,000 rural primary health centres during the first term.",
+          "originState": "campaign-claim",
+          "publishedAt": "2026-12-02",
+          "sourceIds": ["src-ay-2"]
+        }
+      ]
+    },
+    {
+      "id": "cand-03",
+      "slug": "chukwuemeka-nwosu",
+      "fullName": "Chukwuemeka Nwosu",
+      "aliases": ["Emeka Nwosu", "C. Nwosu"],
+      "party": "People's Enterprise Movement",
+      "partyCode": "PEM",
+      "runningMate": "Binta Abdullahi",
+      "ballotStatus": "cleared",
+      "lastReviewed": "2026-12-21",
+      "ballotOrder": 3,
+      "sources": [
+        {
+          "id": "src-cn-1",
+          "title": "INEC Form EC9 Candidate Personal Particulars (Sample)",
+          "publisher": "INEC Nigeria",
+          "url": "https://inecnigeria.org",
+          "capturedAt": "2026-11-11",
+          "fileLabel": "form-ec9-nwosu-sample.pdf",
+          "fileSize": "1.3 MB"
+        },
+        {
+          "id": "src-cn-2",
+          "title": "Editorial Retraction Notice (Sample)",
+          "publisher": "ElectTruth NG Editorial Log",
+          "url": "https://example.org/retraction-cn-01",
+          "capturedAt": "2026-12-14",
+          "fileLabel": "retraction-note-sample.pdf",
+          "fileSize": "185 KB"
+        },
+        {
+          "id": "src-cn-3",
+          "title": "PEM Economic Policy Brief (Sample)",
+          "publisher": "PEM Policy Team",
+          "url": "https://example.org/pem-policy-2027",
+          "capturedAt": "2026-11-29",
+          "fileLabel": "pem-brief-sample.pdf",
+          "fileSize": "950 KB"
+        }
+      ],
+      "facts": [
+        {
+          "id": "cn-birth-year",
+          "kind": "identity",
+          "label": "Date of birth",
+          "value": "19 October 1968",
+          "originState": "official-record",
+          "publishedAt": "2026-11-15",
+          "sourceIds": ["src-cn-1"]
+        },
+        {
+          "id": "cn-state-origin",
+          "kind": "identity",
+          "label": "State of origin",
+          "value": "Anambra State",
+          "originState": "official-record",
+          "publishedAt": "2026-11-15",
+          "sourceIds": ["src-cn-1"]
+        },
+        {
+          "id": "cn-education",
+          "kind": "education",
+          "label": "Undergraduate degree",
+          "value": "B.Eng. Civil Engineering, University of Nigeria, Nsukka (1992)",
+          "originState": "self-declared",
+          "validFrom": "1992-06-01",
+          "publishedAt": "2026-11-15",
+          "sourceIds": ["src-cn-1"]
+        },
+        {
+          "id": "cn-position-senate",
+          "kind": "position",
+          "label": "Member, House of Representatives (sample entry)",
+          "value": "Represented a federal constituency in Anambra State (sample record)",
+          "originState": "official-record",
+          "validFrom": "2011-06-06",
+          "validTo": "2015-06-05",
+          "publishedAt": "2026-11-16",
+          "sourceIds": ["src-cn-1"]
+        },
+        {
+          "id": "cn-retracted-committee",
+          "kind": "position",
+          "label": "Chaired Federal Port Reform Committee (withdrawn)",
+          "value": "Previously listed as committee chair between 2016 and 2018.",
+          "originState": "retracted",
+          "validFrom": "2016-01-01",
+          "validTo": "2018-12-31",
+          "publishedAt": "2026-11-17",
+          "retractedAt": "2026-12-14",
+          "retractionReason": "Withdrawn after review showed the sample entry mixed up two similarly named committees. A reader submitted meeting minutes showing another official served as chair during that period.",
+          "sourceIds": ["src-cn-2"]
+        },
+        {
+          "id": "cn-party-pem",
+          "kind": "party-membership",
+          "label": "Current party membership",
+          "value": "People's Enterprise Movement (PEM), joined 2021",
+          "originState": "self-declared",
+          "validFrom": "2021-05-03",
+          "publishedAt": "2026-11-16",
+          "sourceIds": ["src-cn-1"]
+        },
+        {
+          "id": "cn-pledge-sme",
+          "kind": "campaign-claim",
+          "label": "Small business credit pledge",
+          "value": "Proposes a single-digit credit window for registered small manufacturers.",
+          "originState": "campaign-claim",
+          "publishedAt": "2026-11-30",
+          "sourceIds": ["src-cn-3"]
+        }
+      ]
+    },
+    {
+      "id": "cand-04",
+      "slug": "ibrahim-danladi",
+      "fullName": "Ibrahim Danladi",
+      "aliases": ["Danladi", "I. Danladi"],
+      "party": "United Farmers and Workers Party",
+      "partyCode": "UFWP",
+      "runningMate": "Grace Adeyemi",
+      "ballotStatus": "substituted",
+      "lastReviewed": "2026-12-18",
+      "ballotOrder": 4,
+      "sources": [
+        {
+          "id": "src-id-1",
+          "title": "INEC Nomination Substitution Notice (Sample)",
+          "publisher": "INEC Nigeria",
+          "url": "https://inecnigeria.org",
+          "capturedAt": "2026-12-03",
+          "fileLabel": "inec-substitution-sample.pdf",
+          "fileSize": "510 KB"
+        },
+        {
+          "id": "src-id-2",
+          "title": "UFWP Agricultural Charter (Sample)",
+          "publisher": "UFWP National Secretariat",
+          "url": "https://example.org/ufwp-charter",
+          "capturedAt": "2026-12-04",
+          "fileLabel": "ufwp-charter-sample.pdf",
+          "fileSize": "810 KB"
+        }
+      ],
+      "facts": [
+        {
+          "id": "id-birth-year",
+          "kind": "identity",
+          "label": "Date of birth",
+          "value": "09 May 1974",
+          "originState": "official-record",
+          "publishedAt": "2026-12-04",
+          "sourceIds": ["src-id-1"]
+        },
+        {
+          "id": "id-state-origin",
+          "kind": "identity",
+          "label": "State of origin",
+          "value": "Kano State",
+          "originState": "official-record",
+          "publishedAt": "2026-12-04",
+          "sourceIds": ["src-id-1"]
+        },
+        {
+          "id": "id-declaration",
+          "kind": "declaration",
+          "label": "Public asset declaration",
+          "value": "",
+          "originState": "official-record",
+          "publishedAt": "2026-12-04",
+          "sourceIds": ["src-id-1"]
+        },
+        {
+          "id": "id-party-ufwp",
+          "kind": "party-membership",
+          "label": "Current party membership",
+          "value": "United Farmers and Workers Party (UFWP), nominated via substitution notice",
+          "originState": "official-record",
+          "validFrom": "2026-12-03",
+          "publishedAt": "2026-12-05",
+          "sourceIds": ["src-id-1"]
+        },
+        {
+          "id": "id-pledge-irrigation",
+          "kind": "campaign-claim",
+          "label": "Irrigation expansion pledge",
+          "value": "Pledges to rehabilitate river basin irrigation canals in six northern states.",
+          "originState": "campaign-claim",
+          "publishedAt": "2026-12-06",
+          "sourceIds": ["src-id-2"]
+        }
+      ]
+    },
+    {
+      "id": "cand-05",
+      "slug": "etienam-bassey",
+      "fullName": "Etienam Bassey",
+      "aliases": ["E. Bassey", "Bassey"],
+      "party": "Coastal Heritage Coalition",
+      "partyCode": "CHC",
+      "runningMate": "Sadiq Mohammed",
+      "ballotStatus": "withdrawn",
+      "lastReviewed": "2026-12-17",
+      "ballotOrder": 5,
+      "sources": [
+        {
+          "id": "src-eb-1",
+          "title": "Candidate Withdrawal Filing Notice (Sample)",
+          "publisher": "INEC Nigeria",
+          "url": "https://inecnigeria.org",
+          "capturedAt": "2026-12-09",
+          "fileLabel": "chc-withdrawal-sample.pdf",
+          "fileSize": "330 KB"
+        }
+      ],
+      "facts": [
+        {
+          "id": "eb-birth-year",
+          "kind": "identity",
+          "label": "Date of birth",
+          "value": "25 January 1969",
+          "originState": "official-record",
+          "publishedAt": "2026-11-18",
+          "sourceIds": ["src-eb-1"]
+        },
+        {
+          "id": "eb-state-origin",
+          "kind": "identity",
+          "label": "State of origin",
+          "value": "Cross River State",
+          "originState": "official-record",
+          "publishedAt": "2026-11-18",
+          "sourceIds": ["src-eb-1"]
+        },
+        {
+          "id": "eb-education",
+          "kind": "education",
+          "label": "Undergraduate degree",
+          "value": "LL.B., University of Calabar (1994)",
+          "originState": "self-declared",
+          "validFrom": "1994-09-01",
+          "publishedAt": "2026-11-18",
+          "sourceIds": ["src-eb-1"]
+        },
+        {
+          "id": "eb-party-chc",
+          "kind": "party-membership",
+          "label": "Withdrawal from ballot",
+          "value": "Submitted formal notice of withdrawal from the 2027 presidential race (sample record).",
+          "originState": "official-record",
+          "validFrom": "2026-12-09",
+          "publishedAt": "2026-12-10",
+          "sourceIds": ["src-eb-1"]
+        }
+      ]
+    },
+    {
+      "id": "cand-06",
+      "slug": "funmilayo-adewale",
+      "fullName": "Funmilayo Adewale",
+      "aliases": ["Funmi Adewale", "F. Adewale"],
+      "party": "Forward Democratic Charter",
+      "partyCode": "FDC",
+      "runningMate": "Tersoo Orngu",
+      "ballotStatus": "disqualified",
+      "lastReviewed": "2026-12-19",
+      "ballotOrder": 6,
+      "sources": [
+        {
+          "id": "src-fa-1",
+          "title": "Sample Nomination Review Notice",
+          "publisher": "Public Registry Archive (Sample)",
+          "url": "https://example.org/fdc-review-notice",
+          "capturedAt": "2026-12-11",
+          "fileLabel": "fdc-review-sample.pdf",
+          "fileSize": "490 KB"
+        },
+        {
+          "id": "src-fa-2",
+          "title": "FDC Education Policy Summary (Sample)",
+          "publisher": "FDC Policy Desk",
+          "url": "https://example.org/fdc-edu-2027",
+          "capturedAt": "2026-11-25",
+          "fileLabel": "fdc-education-sample.pdf",
+          "fileSize": "640 KB"
+        }
+      ],
+      "facts": [
+        {
+          "id": "fa-birth-year",
+          "kind": "identity",
+          "label": "Date of birth",
+          "value": "11 November 1976",
+          "originState": "official-record",
+          "publishedAt": "2026-11-16",
+          "sourceIds": ["src-fa-1"]
+        },
+        {
+          "id": "fa-state-origin",
+          "kind": "identity",
+          "label": "State of origin",
+          "value": "Ogun State",
+          "originState": "official-record",
+          "publishedAt": "2026-11-16",
+          "sourceIds": ["src-fa-1"]
+        },
+        {
+          "id": "fa-court",
+          "kind": "court-record",
+          "label": "Nomination timeline review",
+          "value": "Marked disqualified in sample data due to an incomplete filing deadline record (illustrative status only).",
+          "originState": "official-record",
+          "publishedAt": "2026-12-12",
+          "sourceIds": ["src-fa-1"]
+        },
+        {
+          "id": "fa-pledge-schools",
+          "kind": "campaign-claim",
+          "label": "Technical education pledge",
+          "value": "Proposed funding one technical training hub per senatorial district.",
+          "originState": "campaign-claim",
+          "publishedAt": "2026-11-26",
+          "sourceIds": ["src-fa-2"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+.page {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  font-size: 1.0625rem;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+.section {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.sectionHeading {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.625rem;
+}
+
+.body {
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 68ch;
+}
+
+.legendList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  margin-top: 1rem;
+}
+
+.legendItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1rem 1.125rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.legendBadgeCol {
+  display: flex;
+  width: 140px;
+  flex-shrink: 0;
+}
+
+.legendBadgeCol > span {
+  width: 100%;
+  justify-content: center;
+}
+
+.legendDesc {
+  font-size: 0.9375rem;
+  color: var(--ink);
+  min-width: 0;
+}
+
+.actionRow {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding-top: 2.5rem;
+  }
+
+  .title {
+    font-size: 2.25rem;
+  }
+
+  .legendItem {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: center;
+    gap: 1.25rem;
+  }
+}

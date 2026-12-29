@@ -1,0 +1,128 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--surface-white);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 60px;
+}
+
+.desktopLogo {
+  display: none;
+}
+
+.mobileLogo {
+  display: inline-flex;
+}
+
+.nav {
+  display: none;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.navLink:hover {
+  color: var(--green-primary);
+  text-decoration: none;
+}
+
+.navLinkActive {
+  color: var(--green-primary);
+  font-weight: 700;
+  border-bottom-color: var(--green-primary);
+}
+
+.desktopRight {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.langChip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 32px;
+  padding: 0 0.625rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.mobileSearchLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  color: var(--green-primary);
+  text-decoration: none;
+}
+
+.mobileSearchLink:hover {
+  background-color: var(--green-light);
+  text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    min-height: 70px;
+  }
+
+  .mobileLogo,
+  .mobileSearchLink {
+    display: none;
+  }
+
+  .desktopLogo,
+  .nav,
+  .desktopRight {
+    display: flex;
+  }
+
+  .nav {
+    gap: 0.125rem;
+  }
+
+  .navLink {
+    font-size: 0.875rem;
+    padding: 0.5rem 0.625rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .nav {
+    gap: 0.5rem;
+  }
+
+  .navLink {
+    font-size: 0.9375rem;
+    padding: 0.5rem 0.875rem;
+  }
+}

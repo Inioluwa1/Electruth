@@ -1,0 +1,43 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.6875rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.officialRecord {
+  background-color: var(--green-light);
+  color: var(--green-primary);
+  border-color: var(--border);
+}
+
+.selfDeclared {
+  background-color: var(--blue-light);
+  color: var(--blue);
+}
+
+.campaignClaim {
+  background-color: var(--purple-light);
+  color: var(--purple);
+}
+
+.disputed {
+  background-color: var(--amber-light);
+  color: var(--amber);
+}
+
+.retracted {
+  background-color: var(--red-light);
+  color: var(--red);
+}
+
+.neutral {
+  background-color: var(--neutral-badge-bg);
+  color: var(--ink);
+}
