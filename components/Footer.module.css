@@ -2,7 +2,7 @@
   display: none;
   background-color: var(--footer-bg);
   color: var(--footer-text);
-  margin-top: 4rem;
+  margin-top: 0;
 }
 
 .inner {

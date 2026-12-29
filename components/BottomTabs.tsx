@@ -2,18 +2,8 @@
 
 import { Link, usePathname } from "@/lib/navigation";
 import { NAV_STRINGS } from "@/lib/strings";
-import { HomeIcon, MapPinIcon, MenuIcon, UsersIcon } from "./Icons";
+import { HomeIcon, InfoIcon, MapPinIcon, UsersIcon } from "./Icons";
 import styles from "./BottomTabs.module.css";
-
-function isMenuRoute(pathname: string): boolean {
-  return (
-    pathname === "/menu" ||
-    pathname === "/about" ||
-    pathname === "/funding" ||
-    pathname === "/privacy" ||
-    pathname.startsWith("/corrections")
-  );
-}
 
 export function BottomTabs() {
   const pathname = usePathname();
@@ -23,7 +13,7 @@ export function BottomTabs() {
     pathname === "/candidates" || pathname.startsWith("/candidates/");
   const pollingActive =
     pathname === "/polling-unit" || pathname.startsWith("/polling-unit/");
-  const menuActive = isMenuRoute(pathname);
+  const aboutActive = pathname === "/about" || pathname.startsWith("/about/");
 
   return (
     <nav className={styles.bottomNav} aria-label="Mobile navigation">
@@ -55,12 +45,12 @@ export function BottomTabs() {
       </Link>
 
       <Link
-        href="/menu"
-        className={`${styles.tab} ${menuActive ? styles.tabActive : ""}`}
-        aria-current={menuActive ? "page" : undefined}
+        href="/about"
+        className={`${styles.tab} ${aboutActive ? styles.tabActive : ""}`}
+        aria-current={aboutActive ? "page" : undefined}
       >
-        <MenuIcon />
-        <span className={styles.label}>{NAV_STRINGS.menu}</span>
+        <InfoIcon />
+        <span className={styles.label}>{NAV_STRINGS.about}</span>
       </Link>
     </nav>
   );

@@ -2,12 +2,29 @@
   overflow-x: auto;
   border-bottom: 1px solid var(--border);
   -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  width: 100%;
+}
+
+.tabWrap::-webkit-scrollbar {
+  display: none;
 }
 
 .tabList {
   display: flex;
+  align-items: center;
   gap: 0.25rem;
-  min-width: max-content;
+  width: max-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 767px) {
+  .tabList {
+    padding-left: 42%;
+    padding-right: 42%;
+  }
 }
 
 .tab {
@@ -22,6 +39,7 @@
   font-size: 0.9rem;
   font-weight: 500;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .tab:hover {
